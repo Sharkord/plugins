@@ -1,11 +1,11 @@
 {
   "id": "gainshark",
   "name": "GainShark",
-  "description": "Raises the volume limit for users, screen shares and streams from 100% to 200%.",
+  "description": "Raises the volume limit for users, screen shares and streams to 200% and adds a master volume for all voices.",
   "author": "GainShark contributors",
-  "logo": "https://raw.githubusercontent.com/baba537/GainShark/main/docs/logo.png",
-  "homepage": "https://github.com/baba537/GainShark",
-  "screenshots": ["https://raw.githubusercontent.com/baba537/GainShark/main/docs/context-menu.jpg","https://raw.githubusercontent.com/baba537/GainShark/main/docs/settings.jpg"],
+  "logo": "https://raw.githubusercontent.com/Benett53/GainShark/main/docs/logo.png",
+  "homepage": "https://github.com/Benett53/GainShark",
+  "screenshots": ["https://raw.githubusercontent.com/Benett53/GainShark/main/docs/context-menu.jpg","https://raw.githubusercontent.com/Benett53/GainShark/main/docs/settings.jpg"],
   "tags": [],
   "categories": []
 }
