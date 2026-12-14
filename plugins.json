@@ -73,6 +73,14 @@
     },
     "versions": [
       {
+        "version": "0.0.5",
+        "downloadUrl": "https://github.com/Sharkord/music-bot/releases/download/v0.0.5/music-bot-0.0.5.tar.gz",
+        "checksum": "41889dd5c4a8d31429f4fb3028813dce495d7ccb040510dd018bdefc85f6c526",
+        "sdkVersion": 2,
+        "size": 143360,
+        "timestamp": 1797283942156
+      },
+      {
         "version": "0.0.4",
         "downloadUrl": "https://github.com/Sharkord/music-bot/releases/download/v0.0.4/music-bot-0.0.4.tar.gz",
         "checksum": "d26ec75a29feb54709caf53f351c02a923c3a90af155a4152e0b5bd249158908",
@@ -262,6 +270,14 @@
       "screenshots": ["https://i.imgur.com/4WALR7e.png"]
     },
     "versions": [
+      {
+        "version": "0.0.4",
+        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.4/iptv-0.0.4.tar.gz",
+        "checksum": "4a5d490071247b9c75f0be2fc4564106d76c5145492c9552e7a315dde6ac68a2",
+        "sdkVersion": 2,
+        "size": 368640,
+        "timestamp": 1797283979054
+      },
       {
         "version": "0.0.3",
         "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.3/iptv-0.0.3.tar.gz",
