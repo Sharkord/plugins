@@ -73,6 +73,14 @@
     },
     "versions": [
       {
+        "version": "0.0.6",
+        "downloadUrl": "https://github.com/Sharkord/music-bot/releases/download/v0.0.6/music-bot-0.0.6.tar.gz",
+        "checksum": "6e5527576bd2c690e7fd457fc804b03cbec76dc69d2703f59b3e8d8e09406f81",
+        "sdkVersion": 3,
+        "size": 143360,
+        "timestamp": 1797367774199
+      },
+      {
         "version": "0.0.5",
         "downloadUrl": "https://github.com/Sharkord/music-bot/releases/download/v0.0.5/music-bot-0.0.5.tar.gz",
         "checksum": "41889dd5c4a8d31429f4fb3028813dce495d7ccb040510dd018bdefc85f6c526",
