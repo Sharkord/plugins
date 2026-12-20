@@ -1,60 +1,36 @@
 [
   {
     "plugin": {
-      "id": "klipy",
-      "name": "Klipy",
-      "description": "A plugin to share GIFs from Klipy.",
-      "author": "Diogo Martino",
-      "logo": "https://i.imgur.com/LvqJc0W.png",
-      "homepage": "https://github.com/Sharkord/klipy",
-      "tags": [],
-      "categories": [],
-      "verified": true,
-      "screenshots": ["https://i.imgur.com/0f0YHgc.png"]
-    },
-    "versions": [
-      {
-        "version": "0.0.2",
-        "downloadUrl": "https://github.com/Sharkord/klipy/releases/download/v0.0.2/klipy-0.0.2.tar.gz",
-        "checksum": "ec385589f82f11300329e56ecd6d93ae8698e1bec8cbb09216f3d339134f827a",
-        "sdkVersion": 2,
-        "size": 122880,
-        "timestamp": 1788562315264
-      },
-      {
-        "version": "0.0.1",
-        "downloadUrl": "https://github.com/Sharkord/klipy/releases/download/v0.0.1/klipy-0.0.1.tar.gz",
-        "checksum": "5c596fa445757333388535d9f812ff9a9dc56c8a37fbb2a5a28dd9d52d57e0cd",
-        "sdkVersion": 1,
-        "size": 1331200,
-        "timestamp": 1774651378893
-      }
-    ]
-  },
-  {
-    "plugin": {
-      "id": "gifsnap",
-      "name": "GifSnap",
-      "description": "Search and send GIFs from your channel composer, with explicit opt-in and send confirmation.",
-      "author": "Rowix",
-      "logo": "https://raw.githubusercontent.com/rowixgroup/gifsnap-sharkord/v0.0.1-alpha.2/docs/logo.png",
-      "homepage": "https://github.com/rowixgroup/gifsnap-sharkord",
+      "id": "gainshark",
+      "name": "GainShark",
+      "description": "Raises the volume limit for users, screen shares and streams to 200% and adds a master volume for all voices.",
+      "author": "GainShark contributors",
+      "logo": "https://raw.githubusercontent.com/Benett53/GainShark/main/docs/logo.png",
+      "homepage": "https://github.com/Benett53/GainShark",
       "tags": [],
       "categories": [],
       "verified": false,
       "screenshots": [
-        "https://raw.githubusercontent.com/rowixgroup/gifsnap-sharkord/v0.0.1-alpha.2/docs/real-host-picker.png",
-        "https://raw.githubusercontent.com/rowixgroup/gifsnap-sharkord/v0.0.1-alpha.2/docs/real-host-mobile-picker.png"
+        "https://raw.githubusercontent.com/Benett53/GainShark/main/docs/context-menu.jpg",
+        "https://raw.githubusercontent.com/Benett53/GainShark/main/docs/settings.jpg"
       ]
     },
     "versions": [
       {
-        "version": "0.0.1-alpha.2",
-        "downloadUrl": "https://github.com/rowixgroup/gifsnap-sharkord/releases/download/v0.0.1-alpha.2/gifsnap-0.0.1-alpha.2.tar.gz",
-        "checksum": "39df360733884138da6da4b10834e639e9780658d93a9151d30e0a61190e3ada",
+        "version": "1.2.0",
+        "downloadUrl": "https://github.com/Benett53/GainShark/releases/download/v1.2.0/gainshark-1.2.0.tar.gz",
+        "checksum": "8a4ec883f573c158384b4aeaeb64e63de1fc8761f8d478ae064cc20d7120400f",
         "sdkVersion": 2,
-        "size": 11336,
-        "timestamp": 1792541674741
+        "size": 30720,
+        "timestamp": 1797201173680
+      },
+      {
+        "version": "1.1.0",
+        "downloadUrl": "https://github.com/baba537/GainShark/releases/download/v1.1.0/gainshark-1.1.0.tar.gz",
+        "checksum": "ff861c577b8fc5c376053eedb3ef90ad0caf8a38fe167d937b3a0024da65f798",
+        "sdkVersion": 2,
+        "size": 20480,
+        "timestamp": 1791715089409
       }
     ]
   },
@@ -72,6 +48,14 @@
       "screenshots": ["https://i.imgur.com/cYA9yTc.png"]
     },
     "versions": [
+      {
+        "version": "0.0.7",
+        "downloadUrl": "https://github.com/Sharkord/music-bot/releases/download/v0.0.7/music-bot-0.0.7.tar.gz",
+        "checksum": "ca5be82b217631bd8deefe097fb9edb5fd3fd31a46949acabc1ced4deab80efb",
+        "sdkVersion": 3,
+        "size": 46160,
+        "timestamp": 1797800102141
+      },
       {
         "version": "0.0.6",
         "downloadUrl": "https://github.com/Sharkord/music-bot/releases/download/v0.0.6/music-bot-0.0.6.tar.gz",
@@ -175,36 +159,81 @@
   },
   {
     "plugin": {
-      "id": "gainshark",
-      "name": "GainShark",
-      "description": "Raises the volume limit for users, screen shares and streams to 200% and adds a master volume for all voices.",
-      "author": "GainShark contributors",
-      "logo": "https://raw.githubusercontent.com/Benett53/GainShark/main/docs/logo.png",
-      "homepage": "https://github.com/Benett53/GainShark",
+      "id": "iptv",
+      "name": "IPTV",
+      "description": "Allows you to stream IPTV channels directly to voice channels.",
+      "author": "Diogo Martino",
+      "logo": "https://i.imgur.com/ozINkq3.jpeg",
+      "homepage": "https://github.com/Sharkord/iptv",
       "tags": [],
       "categories": [],
-      "verified": false,
-      "screenshots": [
-        "https://raw.githubusercontent.com/Benett53/GainShark/main/docs/context-menu.jpg",
-        "https://raw.githubusercontent.com/Benett53/GainShark/main/docs/settings.jpg"
-      ]
+      "verified": true,
+      "screenshots": ["https://i.imgur.com/4WALR7e.png"]
     },
     "versions": [
       {
-        "version": "1.2.0",
-        "downloadUrl": "https://github.com/Benett53/GainShark/releases/download/v1.2.0/gainshark-1.2.0.tar.gz",
-        "checksum": "8a4ec883f573c158384b4aeaeb64e63de1fc8761f8d478ae064cc20d7120400f",
-        "sdkVersion": 2,
-        "size": 30720,
-        "timestamp": 1797201173680
+        "version": "0.0.5",
+        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.5/iptv-0.0.5.tar.gz",
+        "checksum": "4de7fe4ac825f774a840f55a2b59effa0b8a4914ef1988ca2f241defc75e8613",
+        "sdkVersion": 3,
+        "size": 118702,
+        "timestamp": 1797800264307
       },
       {
-        "version": "1.1.0",
-        "downloadUrl": "https://github.com/baba537/GainShark/releases/download/v1.1.0/gainshark-1.1.0.tar.gz",
-        "checksum": "ff861c577b8fc5c376053eedb3ef90ad0caf8a38fe167d937b3a0024da65f798",
+        "version": "0.0.4",
+        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.4/iptv-0.0.4.tar.gz",
+        "checksum": "4a5d490071247b9c75f0be2fc4564106d76c5145492c9552e7a315dde6ac68a2",
         "sdkVersion": 2,
-        "size": 20480,
-        "timestamp": 1791715089409
+        "size": 368640,
+        "timestamp": 1797283979054
+      },
+      {
+        "version": "0.0.3",
+        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.3/iptv-0.0.3.tar.gz",
+        "checksum": "e153ae996913205951f0ff491458e48b727c1fe618e678a0f6645bf118935fa6",
+        "sdkVersion": 2,
+        "size": 317440,
+        "timestamp": 1792093498904
+      },
+      {
+        "version": "0.0.2",
+        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.2/iptv-0.0.2.tar.gz",
+        "checksum": "67ed0a15006e5b9a7fad2c7dea1005b65b93875830376bb9b7bcc5cdd0085540",
+        "sdkVersion": 2,
+        "size": 317440,
+        "timestamp": 1788562410248
+      },
+      {
+        "version": "0.0.1",
+        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.1/iptv-0.0.1.tar.gz",
+        "checksum": "e1a5cf16fbd40f6c86e2bc4ccf38c2444ed6bd279103d14071b0a70ceec53afc",
+        "sdkVersion": 1,
+        "size": 849920,
+        "timestamp": 1774666607981
+      }
+    ]
+  },
+  {
+    "plugin": {
+      "id": "git-logger",
+      "name": "Git Logger",
+      "description": "Receives GitHub webhooks and posts the events into channels.",
+      "author": "Diogo Martino",
+      "logo": "https://i.imgur.com/igtjVA7.png",
+      "homepage": "https://github.com/Sharkord/git-logger",
+      "tags": [],
+      "categories": [],
+      "verified": true,
+      "screenshots": ["https://i.imgur.com/kc1YEbr.png"]
+    },
+    "versions": [
+      {
+        "version": "0.0.1",
+        "downloadUrl": "https://github.com/Sharkord/git-logger/releases/download/v0.0.1/git-logger-0.0.1.tar.gz",
+        "checksum": "35fcb95f715b666441e44fa98e446964b0bf1613e054f9d1402915a050a32140",
+        "sdkVersion": 2,
+        "size": 143360,
+        "timestamp": 1788564593665
       }
     ]
   },
@@ -266,54 +295,6 @@
   },
   {
     "plugin": {
-      "id": "iptv",
-      "name": "IPTV",
-      "description": "Allows you to stream IPTV channels directly to voice channels.",
-      "author": "Diogo Martino",
-      "logo": "https://i.imgur.com/ozINkq3.jpeg",
-      "homepage": "https://github.com/Sharkord/iptv",
-      "tags": [],
-      "categories": [],
-      "verified": true,
-      "screenshots": ["https://i.imgur.com/4WALR7e.png"]
-    },
-    "versions": [
-      {
-        "version": "0.0.4",
-        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.4/iptv-0.0.4.tar.gz",
-        "checksum": "4a5d490071247b9c75f0be2fc4564106d76c5145492c9552e7a315dde6ac68a2",
-        "sdkVersion": 2,
-        "size": 368640,
-        "timestamp": 1797283979054
-      },
-      {
-        "version": "0.0.3",
-        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.3/iptv-0.0.3.tar.gz",
-        "checksum": "e153ae996913205951f0ff491458e48b727c1fe618e678a0f6645bf118935fa6",
-        "sdkVersion": 2,
-        "size": 317440,
-        "timestamp": 1792093498904
-      },
-      {
-        "version": "0.0.2",
-        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.2/iptv-0.0.2.tar.gz",
-        "checksum": "67ed0a15006e5b9a7fad2c7dea1005b65b93875830376bb9b7bcc5cdd0085540",
-        "sdkVersion": 2,
-        "size": 317440,
-        "timestamp": 1788562410248
-      },
-      {
-        "version": "0.0.1",
-        "downloadUrl": "https://github.com/Sharkord/iptv/releases/download/v0.0.1/iptv-0.0.1.tar.gz",
-        "checksum": "e1a5cf16fbd40f6c86e2bc4ccf38c2444ed6bd279103d14071b0a70ceec53afc",
-        "sdkVersion": 1,
-        "size": 849920,
-        "timestamp": 1774666607981
-      }
-    ]
-  },
-  {
-    "plugin": {
       "id": "voice-mod",
       "name": "Voice Moderation",
       "description": "Disconnect or server-mute someone from a voice call with a right-click, right under the volume slider. No kick from the server.",
@@ -333,6 +314,105 @@
         "sdkVersion": 2,
         "size": 20480,
         "timestamp": 1795101220563
+      }
+    ]
+  },
+  {
+    "plugin": {
+      "id": "klipy",
+      "name": "Klipy",
+      "description": "Share GIFS from Klipy.",
+      "author": "Diogo Martino",
+      "logo": "https://i.imgur.com/LvqJc0W.png",
+      "homepage": "https://github.com/Sharkord/klipy",
+      "tags": [],
+      "categories": [],
+      "verified": true,
+      "screenshots": ["https://i.imgur.com/0f0YHgc.png"]
+    },
+    "versions": [
+      {
+        "version": "0.0.3",
+        "downloadUrl": "https://github.com/Sharkord/klipy/releases/download/v0.0.3/klipy-0.0.3.tar.gz",
+        "checksum": "9c62fc87d2780c33429a6a102bf95aa16d1d96f7bd1fe71cfd9f2bb635cab883",
+        "sdkVersion": 3,
+        "size": 46287,
+        "timestamp": 1797800401666
+      },
+      {
+        "version": "0.0.2",
+        "downloadUrl": "https://github.com/Sharkord/klipy/releases/download/v0.0.2/klipy-0.0.2.tar.gz",
+        "checksum": "ec385589f82f11300329e56ecd6d93ae8698e1bec8cbb09216f3d339134f827a",
+        "sdkVersion": 2,
+        "size": 122880,
+        "timestamp": 1788562315264
+      },
+      {
+        "version": "0.0.1",
+        "downloadUrl": "https://github.com/Sharkord/klipy/releases/download/v0.0.1/klipy-0.0.1.tar.gz",
+        "checksum": "5c596fa445757333388535d9f812ff9a9dc56c8a37fbb2a5a28dd9d52d57e0cd",
+        "sdkVersion": 1,
+        "size": 1331200,
+        "timestamp": 1774651378893
+      }
+    ]
+  },
+  {
+    "plugin": {
+      "id": "streamer",
+      "name": "Streamer",
+      "description": "Stream from streaming software (any WHIP client) into a voice channel, like a screen share.",
+      "author": "Diogo Martino",
+      "logo": "https://i.imgur.com/9BvRIdm.png",
+      "homepage": "https://github.com/Sharkord/streamer",
+      "tags": [],
+      "categories": [],
+      "verified": true,
+      "screenshots": []
+    },
+    "versions": [
+      {
+        "version": "0.0.2",
+        "downloadUrl": "https://github.com/Sharkord/streamer/releases/download/v0.0.2/streamer-0.0.2.tar.gz",
+        "checksum": "238dbeb9499329644e3a234ba723fd1e5f74f226f02612761bea56e677da28e7",
+        "sdkVersion": 3,
+        "size": 44502,
+        "timestamp": 1797800539069
+      },
+      {
+        "version": "0.0.1",
+        "downloadUrl": "https://github.com/Sharkord/streamer/releases/download/v0.0.1/streamer-0.0.1.tar.gz",
+        "checksum": "05ddfccd35e2fafc61e6401164ac5cd19f36165eeac92c01bf5bfd8d9f0c922b",
+        "sdkVersion": 2,
+        "size": 133120,
+        "timestamp": 1794592846689
+      }
+    ]
+  },
+  {
+    "plugin": {
+      "id": "gifsnap",
+      "name": "GifSnap",
+      "description": "Search and send GIFs from your channel composer, with explicit opt-in and send confirmation.",
+      "author": "Rowix",
+      "logo": "https://raw.githubusercontent.com/rowixgroup/gifsnap-sharkord/v0.0.1-alpha.2/docs/logo.png",
+      "homepage": "https://github.com/rowixgroup/gifsnap-sharkord",
+      "tags": [],
+      "categories": [],
+      "verified": false,
+      "screenshots": [
+        "https://raw.githubusercontent.com/rowixgroup/gifsnap-sharkord/v0.0.1-alpha.2/docs/real-host-picker.png",
+        "https://raw.githubusercontent.com/rowixgroup/gifsnap-sharkord/v0.0.1-alpha.2/docs/real-host-mobile-picker.png"
+      ]
+    },
+    "versions": [
+      {
+        "version": "0.0.1-alpha.2",
+        "downloadUrl": "https://github.com/rowixgroup/gifsnap-sharkord/releases/download/v0.0.1-alpha.2/gifsnap-0.0.1-alpha.2.tar.gz",
+        "checksum": "39df360733884138da6da4b10834e639e9780658d93a9151d30e0a61190e3ada",
+        "sdkVersion": 2,
+        "size": 11336,
+        "timestamp": 1792541674741
       }
     ]
   },
@@ -380,30 +460,6 @@
   },
   {
     "plugin": {
-      "id": "git-logger",
-      "name": "Git Logger",
-      "description": "Receives GitHub webhooks and posts the events into channels.",
-      "author": "Diogo Martino",
-      "logo": "https://i.imgur.com/igtjVA7.png",
-      "homepage": "https://github.com/Sharkord/git-logger",
-      "tags": [],
-      "categories": [],
-      "verified": true,
-      "screenshots": ["https://i.imgur.com/kc1YEbr.png"]
-    },
-    "versions": [
-      {
-        "version": "0.0.1",
-        "downloadUrl": "https://github.com/Sharkord/git-logger/releases/download/v0.0.1/git-logger-0.0.1.tar.gz",
-        "checksum": "35fcb95f715b666441e44fa98e446964b0bf1613e054f9d1402915a050a32140",
-        "sdkVersion": 2,
-        "size": 143360,
-        "timestamp": 1788564593665
-      }
-    ]
-  },
-  {
-    "plugin": {
       "id": "sharkord-rtmp-live",
       "name": "RTMP Live",
       "description": "Accept an RTMP push from OBS or a DJI action camera and publish it into a voice channel as a live stream.",
@@ -423,30 +479,6 @@
         "sdkVersion": 2,
         "size": 1064960,
         "timestamp": 1795053180719
-      }
-    ]
-  },
-  {
-    "plugin": {
-      "id": "streamer",
-      "name": "Streamer",
-      "description": "Stream from streaming software (any WHIP client) into a voice channel, like a screen share.",
-      "author": "Diogo Martino",
-      "logo": "https://i.imgur.com/9BvRIdm.png",
-      "homepage": "https://github.com/Sharkord/streamer",
-      "tags": [],
-      "categories": [],
-      "verified": true,
-      "screenshots": []
-    },
-    "versions": [
-      {
-        "version": "0.0.1",
-        "downloadUrl": "https://github.com/Sharkord/streamer/releases/download/v0.0.1/streamer-0.0.1.tar.gz",
-        "checksum": "05ddfccd35e2fafc61e6401164ac5cd19f36165eeac92c01bf5bfd8d9f0c922b",
-        "sdkVersion": 2,
-        "size": 133120,
-        "timestamp": 1794592846689
       }
     ]
   }
