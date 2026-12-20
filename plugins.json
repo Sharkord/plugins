@@ -228,6 +228,14 @@
     },
     "versions": [
       {
+        "version": "0.0.2",
+        "downloadUrl": "https://github.com/Sharkord/git-logger/releases/download/v0.0.2/git-logger-0.0.2.tar.gz",
+        "checksum": "752e6052598d16e60f8e9566cf608ec5454fd342325445346475526d07756a3b",
+        "sdkVersion": 3,
+        "size": 51583,
+        "timestamp": 1797801991542
+      },
+      {
         "version": "0.0.1",
         "downloadUrl": "https://github.com/Sharkord/git-logger/releases/download/v0.0.1/git-logger-0.0.1.tar.gz",
         "checksum": "35fcb95f715b666441e44fa98e446964b0bf1613e054f9d1402915a050a32140",
