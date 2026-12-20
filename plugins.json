@@ -260,6 +260,14 @@
     },
     "versions": [
       {
+        "version": "0.0.6",
+        "downloadUrl": "https://github.com/Sharkord/soundboard/releases/download/v0.0.6/soundboard-0.0.6.tar.gz",
+        "checksum": "b29744779158114f0cb2a896f30dd8c80eecfbaf90b739c8738029af71d6c982",
+        "sdkVersion": 3,
+        "size": 84223,
+        "timestamp": 1797802352758
+      },
+      {
         "version": "0.0.5",
         "downloadUrl": "https://github.com/Sharkord/soundboard/releases/download/v0.0.5/soundboard-0.0.5.tar.gz",
         "checksum": "e4f5bb62afc463e4ad220a893c4805924f38035993d7952e1fcf7775aa0a3db2",
