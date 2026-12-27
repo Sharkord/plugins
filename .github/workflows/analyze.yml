@@ -1,10 +1,12 @@
 name: analyze
 
+# Turned off. To turn it back on, replace `workflow_dispatch:` with the trigger below.
 on:
-  pull_request_target:
-    types: [opened, synchronize, reopened]
-    paths:
-      - 'plugins/**/versions/*.json'
+  workflow_dispatch:
+  # pull_request_target:
+  #   types: [opened, synchronize, reopened]
+  #   paths:
+  #     - 'plugins/**/versions/*.json'
 
 jobs:
   analyze:
@@ -22,7 +24,7 @@ jobs:
       - name: Detect new version files
         id: detect
         run: |
-          added_files=$(git diff --name-only --diff-filter=A "${{ github.event.pull_request.base.sha }}" "${{ github.event.pull_request.head.sha }}" -- 'plugins/*/versions/*.json')
+          added_files=$(git diff --name-only --no-renames --diff-filter=AMT "${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}" -- 'plugins/*/versions/*.json')
           {
             echo 'files<<EOF'
             echo "$added_files"

@@ -1,0 +1,109 @@
+name: ai-review
+
+# pull_request_target gives fork pull requests access to the secret. This is safe
+# only while nothing from the pull request is executed: the code, dependencies and
+# workflow come from the base branch, and only JSON files are taken from the PR.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+    paths:
+      - 'plugins/**/versions/*.json'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      report: ${{ steps.report.outputs.report }}
+    env:
+      BASE_SHA: ${{ github.event.pull_request.base.sha }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      REPORT_FILE: ${{ github.workspace }}/ai-review.md
+    steps:
+      - name: Checkout base branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Collect version files
+        id: collect
+        run: |
+          git fetch --quiet origin "$HEAD_SHA"
+          files=$(git diff --name-only --no-renames --diff-filter=AMT "$BASE_SHA...$HEAD_SHA" -- 'plugins/*/versions/*.json')
+
+          # git show writes plain files, so a symlink in the PR stays harmless.
+          for file in $files; do
+            if ! [[ "$file" =~ ^plugins/[a-z0-9-]+/versions/[A-Za-z0-9_.+-]+\.json$ ]]; then
+              echo "::error::Unexpected version file path"
+              exit 1
+            fi
+            plugin=$(dirname "$(dirname "$file")")
+            mkdir -p "$plugin/versions"
+            git show "$HEAD_SHA:$file" > "$file"
+            git show "$HEAD_SHA:$plugin/plugin.json" > "$plugin/plugin.json"
+          done
+
+          echo "files=$(echo $files)" >> "$GITHUB_OUTPUT"
+
+      - name: Setup Bun
+        if: steps.collect.outputs.files != ''
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version: 1.5.0
+
+      - name: Install deps
+        if: steps.collect.outputs.files != ''
+        run: bun install --frozen-lockfile --ignore-scripts
+
+      - name: Review plugins
+        if: steps.collect.outputs.files != ''
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          FILES: ${{ steps.collect.outputs.files }}
+        run: bun scripts/ai-review.ts $FILES
+
+      - name: Export report
+        id: report
+        if: always() && hashFiles('ai-review.md') != ''
+        run: |
+          delimiter=$(uuidgen)
+          {
+            echo "report<<$delimiter"
+            cat "$REPORT_FILE"
+            echo
+            echo "$delimiter"
+          } >> "$GITHUB_OUTPUT"
+
+  # A separate job, so the one that handles plugin code can never act as the app.
+  comment:
+    needs: review
+    if: ${{ !cancelled() && needs.review.outputs.report != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      id-token: write
+    steps:
+      - name: Get app token
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.SHARKORD_BOT_CLIENT_ID }}
+          permission-pull-requests: write
+
+      - name: Comment on the pull request
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          REPORT: ${{ needs.review.outputs.report }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          printf '%s' "$REPORT" | gh pr comment "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" \
+            --edit-last --create-if-none --body-file -
