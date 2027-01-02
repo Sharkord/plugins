@@ -1,0 +1,12 @@
+{
+  "id": "sharktunes",
+  "name": "SharkTunes",
+  "description": "Plays music from YouTube in voice channels, with a shared queue, history, favorites, playlists and an on-disk cache. Downloads yt-dlp, FFmpeg and QuickJS from their GitHub releases on first start and verifies their checksums.",
+  "author": "furkanpnr",
+  "logo": "https://raw.githubusercontent.com/furkanpnr/sharktunes/main/assets/logo.png",
+  "homepage": "https://github.com/furkanpnr/sharktunes",
+  "screenshots": [],
+  "verified": false,
+  "tags": [],
+  "categories": []
+}
